@@ -8,8 +8,8 @@
   "report": [
     {
       "count": 33,
-      "mae_after": 4.0484940752387635,
-      "mae_before": 4.118876387605012,
+      "mae_after": 4.048093846236507,
+      "mae_before": 4.118597330728677,
       "multiplier": 0.9099999999999999,
       "role": "MID_AM"
     }
